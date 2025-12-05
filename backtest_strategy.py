@@ -165,7 +165,6 @@ class BTCSlopeBacktest:
         print(f"\nEntry signals: {entry_signal.sum()}")
         print(f"Exit signals: {exit_signal.sum()}")
         
-        # Запускаем бэктест с vectorbt
         portfolio = vbt.Portfolio.from_signals(
             close=close,
             entries=entry_signal,
